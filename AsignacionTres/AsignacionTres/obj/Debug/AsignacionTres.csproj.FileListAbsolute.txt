@@ -1,0 +1,225 @@
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\AsignacionTres.dll.config
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\AsignacionTres.dll
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\AsignacionTres.pdb
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\roslyn\csc.exe
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\roslyn\csc.exe.config
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\roslyn\csc.rsp
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\roslyn\csi.exe
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\roslyn\csi.exe.config
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\roslyn\csi.rsp
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\roslyn\System.AppContext.dll
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\roslyn\System.Console.dll
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\roslyn\System.IO.Compression.dll
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\roslyn\System.Net.Http.dll
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\roslyn\System.Net.Sockets.dll
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\roslyn\System.ValueTuple.dll
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\roslyn\System.Xml.XPath.dll
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\roslyn\vbc.exe
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\roslyn\vbc.exe.config
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\roslyn\vbc.rsp
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\roslyn\VBCSCompiler.exe
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\Antlr3.Runtime.dll
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\AspNet.ScriptManager.jQuery.dll
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\Microsoft.AspNet.FriendlyUrls.dll
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\Microsoft.AspNet.Web.Optimization.WebForms.dll
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\Microsoft.ScriptManager.MSAjax.dll
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\Microsoft.ScriptManager.WebForms.dll
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\Newtonsoft.Json.dll
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\System.Web.Optimization.dll
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\WebGrease.dll
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\System.Web.Optimization.xml
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\Newtonsoft.Json.xml
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\Antlr3.Runtime.pdb
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\Microsoft.AspNet.FriendlyUrls.xml
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\es\System.Web.Optimization.resources.dll
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\bin\es\Microsoft.AspNet.FriendlyUrls.resources.dll
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\obj\Debug\AsignacionTres.csproj.AssemblyReference.cache
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\obj\Debug\AsignacionTres.csproj.CoreCompileInputs.cache
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\obj\Debug\AsignacionTres.csproj.CopyComplete
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\obj\Debug\AsignacionTres.dll
+C:\Users\mange\Documents\.net\AsignacionTres\AsignacionTres\obj\Debug\AsignacionTres.pdb
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\obj\Debug\AsignacionTres.csproj.AssemblyReference.cache
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\obj\Debug\AsignacionTres.csproj.CoreCompileInputs.cache
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\AsignacionTres.dll.config
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\AsignacionTres.dll
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\AsignacionTres.pdb
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\roslyn\csc.exe
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\roslyn\csc.exe.config
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\roslyn\csc.rsp
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\roslyn\csi.exe
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\roslyn\csi.exe.config
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\roslyn\csi.rsp
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\roslyn\System.AppContext.dll
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\roslyn\System.Console.dll
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\roslyn\System.IO.Compression.dll
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\roslyn\System.Net.Http.dll
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\roslyn\System.Net.Sockets.dll
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\roslyn\System.ValueTuple.dll
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\roslyn\System.Xml.XPath.dll
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\roslyn\vbc.exe
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\roslyn\vbc.exe.config
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\roslyn\vbc.rsp
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\roslyn\VBCSCompiler.exe
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\Antlr3.Runtime.dll
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\AspNet.ScriptManager.jQuery.dll
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\Microsoft.AspNet.FriendlyUrls.dll
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\Microsoft.AspNet.Web.Optimization.WebForms.dll
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\Microsoft.ScriptManager.MSAjax.dll
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\Microsoft.ScriptManager.WebForms.dll
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\Newtonsoft.Json.dll
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\System.Web.Optimization.dll
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\WebGrease.dll
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\System.Web.Optimization.xml
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\Newtonsoft.Json.xml
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\Antlr3.Runtime.pdb
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\Microsoft.AspNet.FriendlyUrls.xml
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\es\System.Web.Optimization.resources.dll
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\bin\es\Microsoft.AspNet.FriendlyUrls.resources.dll
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\obj\Debug\AsignacionTres.dll
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\obj\Debug\AsignacionTres.pdb
+C:\Users\dooha\OneDrive\Escritorio\AsignacionTres\AsignacionTres\AsignacionTres\obj\Debug\Asignaci.05F774CA.Up2Date
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\AsignacionTres.dll.config
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\AsignacionTres.dll
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\AsignacionTres.pdb
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\roslyn\csc.exe
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\roslyn\csc.exe.config
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\roslyn\csc.rsp
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\roslyn\csi.exe
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\roslyn\csi.exe.config
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\roslyn\csi.rsp
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\roslyn\System.AppContext.dll
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\roslyn\System.Console.dll
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\roslyn\System.IO.Compression.dll
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\roslyn\System.Net.Http.dll
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\roslyn\System.Net.Sockets.dll
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\roslyn\System.ValueTuple.dll
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\roslyn\System.Xml.XPath.dll
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\roslyn\vbc.exe
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\roslyn\vbc.exe.config
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\roslyn\vbc.rsp
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\roslyn\VBCSCompiler.exe
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\Antlr3.Runtime.dll
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\AspNet.ScriptManager.jQuery.dll
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\Microsoft.AspNet.FriendlyUrls.dll
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\Microsoft.AspNet.Web.Optimization.WebForms.dll
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\Microsoft.ScriptManager.MSAjax.dll
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\Microsoft.ScriptManager.WebForms.dll
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\Newtonsoft.Json.dll
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\System.Web.Optimization.dll
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\WebGrease.dll
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\System.Web.Optimization.xml
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\Newtonsoft.Json.xml
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\Antlr3.Runtime.pdb
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\Microsoft.AspNet.FriendlyUrls.xml
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\es\System.Web.Optimization.resources.dll
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\bin\es\Microsoft.AspNet.FriendlyUrls.resources.dll
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\obj\Debug\AsignacionTres.csproj.AssemblyReference.cache
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\obj\Debug\AsignacionTres.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\obj\Debug\Asignaci.05F774CA.Up2Date
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\obj\Debug\AsignacionTres.dll
+C:\Users\Admin\Documents\Castro Carazo\PROGRA V\ASIG 3\AsignacionTres\AsignacionTres\obj\Debug\AsignacionTres.pdb
